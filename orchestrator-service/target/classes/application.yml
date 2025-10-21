@@ -1,0 +1,17 @@
+server:
+  port: 8084
+
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+management:
+  endpoints.web.exposure.include: health,info,prometheus
+  tracing:
+    enabled: true
+  otlp:
+    tracing:
+      endpoint: http://localhost:4317
