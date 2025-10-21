@@ -1,0 +1,22 @@
+# Java
+target/
+*.class
+*.log
+*.jar
+*.war
+*.ear
+
+# IntelliJ / Eclipse
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+bin/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
